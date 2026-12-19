@@ -8,9 +8,15 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "test": "node --check src/index.js && node --test tests/*.test.js"
+    "test": "node --check src/index.js && node --test tests/*.test.js",
+    "package:release": "node tools/package-release.mjs"
   },
-  "keywords": ["telegram", "telegram-bot", "cloudflare-workers", "webhook"],
+  "keywords": [
+    "telegram",
+    "telegram-bot",
+    "cloudflare-workers",
+    "webhook"
+  ],
   "homepage": "https://github.com/clouddrive-code/my-telegram-bot#readme",
   "repository": {
     "type": "git",
