@@ -1,0 +1,6 @@
+name = "my-telegram-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-10"
+
+# Note: BOT_TOKEN, ADMIN_IDS, WEBHOOK_SECRET should be set via
+# `wrangler secret put` or Cloudflare Dashboard, not here.

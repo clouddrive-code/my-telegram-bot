@@ -1,0 +1,5 @@
+# Local development only. Copy to .dev.vars and fill in your own values.
+# Never commit real secrets.
+BOT_TOKEN=
+ADMIN_IDS=
+WEBHOOK_SECRET=

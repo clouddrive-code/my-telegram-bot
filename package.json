@@ -1,0 +1,29 @@
+{
+  "name": "my-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram two-way private-chat forwarding bot on Cloudflare Workers, with Chinese/English auto replies and webhook secret verification.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --check src/index.js && node --test tests/*.test.js"
+  },
+  "keywords": ["telegram", "telegram-bot", "cloudflare-workers", "webhook"],
+  "homepage": "https://github.com/clouddrive-code/my-telegram-bot#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clouddrive-code/my-telegram-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/clouddrive-code/my-telegram-bot/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.166.0"
+  }
+}
