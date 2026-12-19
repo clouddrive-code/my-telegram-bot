@@ -1,5 +1,6 @@
 # my-telegram-bot
 
+[![CI](https://github.com/clouddrive-code/my-telegram-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/clouddrive-code/my-telegram-bot/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 Telegram two-way private chat forwarding bot based on Cloudflare Workers, with automatic Chinese/English bilingual responses.
 
 ## ✨ Features
@@ -89,3 +90,18 @@ Summary:
 ## 📄 License
 
 MIT License
+
+## Contact & Support
+
+- **Contact the developer**: [alexkunde2001@outlook.com](mailto:alexkunde2001@outlook.com)
+- If this project helps you, consider sponsoring the developer to support ongoing maintenance:
+
+| Network | Address |
+| --- | --- |
+| Ethereum | `0xab6a74B217D0F1A35c46dcfa5298cE0edB8676dD` |
+| Polygon | `0xab6a74B217D0F1A35c46dcfa5298cE0edB8676dD` |
+| Bitcoin | `bc1qhn4m5674pkrapty3m9euycf63vvrc25828wdk0` |
+| Solana | `37zrfoYkB6RLjmKHdvgHhZmRQs62NCiTq6gnHdPhCGy6` |
+| Tron | `TUgimJHWz7bpVF9J8wha7n6QtQD3TsioY1` |
+
+> Always double-check the network and address before sending; assets sent on the wrong network cannot be recovered.

@@ -1,5 +1,6 @@
 # my-telegram-bot
 
+[![CI](https://github.com/clouddrive-code/my-telegram-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/clouddrive-code/my-telegram-bot/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 基于 Cloudflare Workers 的 Telegram 双向私聊转发机器人，支持中英文双语自动响应。
 
 ## ✨ 特性
@@ -85,6 +86,21 @@ my-telegram-bot/
 | `BOT_TOKEN` | Secret | Telegram Bot Token |
 | `ADMIN_IDS` | Secret/Var | 管理员 ID，多个用逗号分隔 |
 | `WEBHOOK_SECRET` | Secret | Webhook 密钥，用于 /install /uninstall 授权及请求验证 |
+
+## 联系与赞助
+
+- **联系开发者**：[alexkunde2001@outlook.com](mailto:alexkunde2001@outlook.com)
+- 如果这个项目对你有帮助，欢迎赞助开发者，支持持续维护与更新：
+
+| 网络 | 收款地址 |
+| --- | --- |
+| Ethereum | `0xab6a74B217D0F1A35c46dcfa5298cE0edB8676dD` |
+| Polygon | `0xab6a74B217D0F1A35c46dcfa5298cE0edB8676dD` |
+| Bitcoin | `bc1qhn4m5674pkrapty3m9euycf63vvrc25828wdk0` |
+| Solana | `37zrfoYkB6RLjmKHdvgHhZmRQs62NCiTq6gnHdPhCGy6` |
+| Tron | `TUgimJHWz7bpVF9J8wha7n6QtQD3TsioY1` |
+
+> 转账前请务必核对网络与地址；不同网络的资产不可互转，误转无法找回。
 
 ## 📄 许可证
 
